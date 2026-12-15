@@ -1,6 +1,6 @@
 {
   "payload": {
-    "issued_at": "2026-12-15T12:59:34.571Z",
+    "issued_at": "2026-12-15T13:00:38.578Z",
     "licenses": {
       "LIC-vine-1": {
         "enabled": true,
@@ -21,10 +21,11 @@
           "rule_scan_redrop_etv_max": null,
           "watchlist_scan_interval_ms": null,
           "allowed_machine_codes": null
-        }
+        },
+        "expire": "2027-01-14"
       }
     },
     "v": 1
   },
-  "sig": "7sRbEaZUd4CxHPNlu/cyGXBRANbY9GLD8C0zx8VRfCeXEzXezMVBPODRrRxWaEf6y/KdBH+P/vl61ZwY9mdQAg=="
+  "sig": "boXLpuWXf7nC32Ys3f4sLcTTbk4U8xs3wjVn4EqgCaYyAkeOKDdsSsqJpAvrdv5vsEf2I5BnFdPFQbc/gZ+JCA=="
 }
