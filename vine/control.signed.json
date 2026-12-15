@@ -1,0 +1,30 @@
+{
+  "payload": {
+    "issued_at": "2026-12-15T12:56:42.337Z",
+    "licenses": {
+      "LIC-vine-1": {
+        "enabled": true,
+        "policy": {
+          "allowed_sources": null,
+          "asin_receive_wait_ms": null,
+          "dedup_seconds": null,
+          "discord_dedup_seconds": null,
+          "fiber_rocket": null,
+          "prerelease_block_silver": null,
+          "prerelease_delay_offset_ms": null,
+          "quota_cap": null,
+          "redrop_max_age_days": null,
+          "remote_delay_offset_ms": null,
+          "rule_scan_enabled": null,
+          "rule_scan_interval_ms": null,
+          "rule_scan_limit": null,
+          "rule_scan_redrop_etv_max": null,
+          "watchlist_scan_interval_ms": null,
+          "allowed_machine_codes": null
+        }
+      }
+    },
+    "v": 1
+  },
+  "sig": "/gr7F7QMgieizgWkp3GG8GWISljbKZAxiVGyfHN4bPEkIeo/2PWrw9jQNMt+H5zrJQpl9z+XaeKIHzVDlqKaAg=="
+}
