@@ -1,0 +1,29 @@
+{
+  "payload": {
+    "issued_at": "2026-12-15T12:51:55.323Z",
+    "licenses": {
+      "LIC-YEXIU-1": {
+        "enabled": true,
+        "policy": {
+          "allowed_sources": null,
+          "asin_receive_wait_ms": null,
+          "dedup_seconds": null,
+          "discord_dedup_seconds": null,
+          "fiber_rocket": null,
+          "prerelease_block_silver": null,
+          "prerelease_delay_offset_ms": null,
+          "quota_cap": null,
+          "redrop_max_age_days": null,
+          "remote_delay_offset_ms": null,
+          "rule_scan_enabled": null,
+          "rule_scan_interval_ms": null,
+          "rule_scan_limit": null,
+          "rule_scan_redrop_etv_max": null,
+          "watchlist_scan_interval_ms": null
+        }
+      }
+    },
+    "v": 1
+  },
+  "sig": "/pyskDMWmJkl4S0MXlvCVRFUeppCEM1px0OO9QljgoTKxOKiSLx9P+CUR8/pp9ztSKkFQx7DDq3vCjoqvqqtCA=="
+}
