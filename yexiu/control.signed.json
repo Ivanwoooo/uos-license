@@ -1,6 +1,6 @@
 {
   "payload": {
-    "issued_at": "2026-12-15T12:51:55.323Z",
+    "issued_at": "2026-12-15T12:54:45.362Z",
     "licenses": {
       "LIC-YEXIU-1": {
         "enabled": true,
@@ -19,11 +19,12 @@
           "rule_scan_interval_ms": null,
           "rule_scan_limit": null,
           "rule_scan_redrop_etv_max": null,
-          "watchlist_scan_interval_ms": null
+          "watchlist_scan_interval_ms": null,
+          "allowed_machine_codes": null
         }
       }
     },
     "v": 1
   },
-  "sig": "/pyskDMWmJkl4S0MXlvCVRFUeppCEM1px0OO9QljgoTKxOKiSLx9P+CUR8/pp9ztSKkFQx7DDq3vCjoqvqqtCA=="
+  "sig": "ZLj3lAMqhiWqyPRgm+A3UIPa4DYlxK0pGCwSXyU4TSqPIlmCt9oP8F77E17FnaCv13DbcpBSaaD1pHh5zeDgAg=="
 }
